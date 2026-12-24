@@ -18,7 +18,7 @@
 
 ### 二、快速开始
 
-> **环境要求**：本项目在 `go.mod` 中声明 `go 1.27.4`（与 CI 的 `go-version: '1.27.4'`、Dockerfile 的 `golang:1.27.4-alpine` 一致）。未声明 `toolchain` 指令，因此不会自动下载其它工具链；如显式指定，可用 `GOTOOLCHAIN=go1.27.4 go build`。
+> **环境要求**：本项目在 `go.mod` 中声明 `go 1.27.5`（与 CI 的 `go-version: '1.27.5'`、Dockerfile 的 `golang:1.27.5-alpine` 一致）。未声明 `toolchain` 指令，因此不会自动下载其它工具链；如显式指定，可用 `GOTOOLCHAIN=go1.27.5 go build`。
 
 ```bash
 go mod tidy
@@ -81,7 +81,7 @@ func main() {
 | 参数       | 默认值 | 说明                                                      |
 |------------|--------|-----------------------------------------------------------|
 | `-conf`    | 空     | JSON 配置文件路径；提供后按配置启动多个 TCP / WebSocket 监听器，并从 `auth` 段加载凭据与 ACL。**配置装载失败（含不支持的 listener scheme、非法 `auth` 段）会以退出码 2 终止启动，不会带着半份配置继续运行** |
-| `--version` | —    | 打印 `MqttBrokerCore <版本>` 并退出；版本号与仓库根目录 `VERSION` 文件一致（当前 `1.0.20261123`），同一常量也会出现在启动日志里 |
+| `--version` | —    | 打印 `MqttBrokerCore <版本>` 并退出；版本号与仓库根目录 `VERSION` 文件一致（当前 `1.0.20261224`），同一常量也会出现在启动日志里 |
 | `HROTTI_URL` | `tcp://0.0.0.0:1883` | 未提供 `-conf` 时的单监听地址，格式为 `tcp://…` 或 `ws://…`；此路径下无 `auth` 配置，broker 为 fail-closed |
 
 ### 五、配置文件（JSON 示例）

@@ -12,9 +12,9 @@ import (
 )
 
 // Version 是本程序的版本号, 与仓库根目录 VERSION 文件保持一致
-// (1.0.20261123)。改动版本时两处必须同步。`--version` 输出该常量, 启动
+// (1.0.20261224)。改动版本时两处必须同步。`--version` 输出该常量, 启动
 // 日志也会打印它, 使 VERSION 文件不再是无人引用的事实来源。
-const Version = "1.0.20261123"
+const Version = "1.0.20261224"
 
 // resolveListener returns a listener for the HROTTI_URL environment variable,
 // falling back to the default tcp://0.0.0.0:1883 when the env var is empty or

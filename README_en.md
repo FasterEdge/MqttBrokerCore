@@ -18,7 +18,7 @@
 
 ### 2. Quick Start
 
-> **Environment requirement**: this project declares `go 1.27.4` in `go.mod` (matching the CI `go-version: '1.27.4'` and the Dockerfile's `golang:1.27.4-alpine`). No `toolchain` directive is declared, so no other toolchain is downloaded automatically; to specify explicitly, use `GOTOOLCHAIN=go1.27.4 go build`.
+> **Environment requirement**: this project declares `go 1.27.5` in `go.mod` (matching the CI `go-version: '1.27.5'` and the Dockerfile's `golang:1.27.5-alpine`). No `toolchain` directive is declared, so no other toolchain is downloaded automatically; to specify explicitly, use `GOTOOLCHAIN=go1.27.5 go build`.
 
 ```bash
 go mod tidy
@@ -83,7 +83,7 @@ func main() {
 | Argument | Default | Description |
 |----------|---------|-------------|
 | `-conf`  | (empty) | Path to a JSON config file; when provided, starts the listeners described in the config and loads credentials/ACL from its `auth` section. **A config load failure — including an unsupported listener scheme or an invalid `auth` section — exits with status 2 instead of running with a half-loaded config** |
-| `--version` | — | Prints `MqttBrokerCore <version>` and exits; the version matches the `VERSION` file in the repository root (currently `1.0.20261123`) and is also the first line of the startup log |
+| `--version` | — | Prints `MqttBrokerCore <version>` and exits; the version matches the `VERSION` file in the repository root (currently `1.0.20261224`) and is also the first line of the startup log |
 | `HROTTI_URL` | `tcp://0.0.0.0:1883` | Single-listener address in `tcp://…` or `ws://…` form when `-conf` is not provided; on this path there is no `auth` config and the broker is fail-closed |
 
 ### 5. Config File (JSON Example)
